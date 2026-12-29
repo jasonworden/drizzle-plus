@@ -18,6 +18,7 @@
     "docs:dev": "pnpm run build && lildocs dev ./docs",
     "format": "prettier --write .",
     "lint": "tsc-lint",
+    "lint:mermaid": "mermaid-lint",
     "test": "vitest",
     "test:extensions": "tsc -p tsconfig.extensions.json",
     "prepublishOnly": "pnpm build"
@@ -26,6 +27,7 @@
     "@aleclarson/watchlist": "^0.3.5",
     "@alloc/prettier-config": "^1.0.0",
     "@libsql/client": "^0.15.9",
+    "@mermaid-lint/cli": "0.87.0",
     "@types/node": "^24.0.5",
     "drizzle-kit": "rc",
     "drizzle-orm": "rc",
